@@ -23,7 +23,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
-      - name: Verify PWA output
+      - name: Verify web app output
         run: node scripts/check-pages.mjs
       - uses: actions/upload-pages-artifact@v3
         with:
