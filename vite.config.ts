@@ -6,7 +6,7 @@ export default defineConfig({
     base: './',
     plugins: [plugin()],
     define: { 'import.meta.env.VITE_BUILD_ID': JSON.stringify(process.env.VITE_BUILD_ID || new Date().toISOString()) },
-    preview: { port: 51115, strictPort: true },
+    preview: { port: 51116, strictPort: true },
     server: {
         port: 51114,
         watch: {
